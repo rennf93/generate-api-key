@@ -53,7 +53,7 @@ jobs:
         persist-credentials: false
 
     - name: Check Docker Hub Status
-      uses: crazy-max/ghaction-docker-status@8924b6134452fab7da5c3fdf17f5c4befd1fc244 # v4
+      uses: crazy-max/ghaction-docker-status@a54d97ec46d198f685af504cd5fa9f7a90bed876 # v4
       with:
         overall_threshold: degraded_performance
         authentication_threshold: service_disruption
